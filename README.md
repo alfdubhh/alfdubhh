@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey, I'm Alfie 👋
 
-<!--
-**alfdubhh/alfdubhh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in technology, coding, digital media and game development. I enjoy figuring out how things work, experimenting with new ideas and turning random thoughts into projects.
 
-Here are some ideas to get you started:
+> I make the answers to issues that didn't even need creating.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 What I'm interested in
+- Development
+- Game development
+- Technology & IoT
+- Digital media
+
+## 🛠️ What I'm working with
+- Python
+- HTML & CSS
+- Flask
+- Git & GitHub
+
+## 🚀 What's next?
+
+I'm probably starting another project.
+
+Thanks for stopping by!
